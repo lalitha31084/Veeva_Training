@@ -1,0 +1,16 @@
+<suite name="MySuite">
+    <test name="Test1">
+        <classes>
+            <class name="tests.AllAnnotations"/>
+            <methods>
+                <include  name="beforeClass"/>
+                <include  name="beforeTest"/>
+            </methods>
+
+        </classes>
+    </test>
+
+</suite>
+
+
+
