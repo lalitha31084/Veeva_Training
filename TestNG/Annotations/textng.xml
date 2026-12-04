@@ -1,0 +1,12 @@
+<suite name="MySuite">
+    <test name="Test1">
+        <classes>
+            <class name="tests.AnnotationsTest"/>
+
+        </classes>
+    </test>
+
+</suite>
+
+
+
