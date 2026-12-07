@@ -1,0 +1,21 @@
+<suite name="MySuite">
+    <test name="Test1">
+        <groups>
+        <define name="quick">
+            <include name="smoke" />
+            <include name="sanity" />
+            <include  name="functional"/>
+        </define>
+        <run>
+            <include  name="quick"/>
+        </run>
+        </groups>
+        <classes>
+            <class name="tests.MetaGroups"/>
+        </classes>
+    </test>
+
+</suite>
+
+
+
